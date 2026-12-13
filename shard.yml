@@ -1,0 +1,14 @@
+name: json-rpc
+version: 0.1.0
+
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
+
+description: |
+  A strongly-typed, zero-dependency JSON-RPC 2.0 shard for Crystal with
+  compile-time method contracts, batching, multiple transports, and
+  bidirectional peer connections.
+
+crystal: ">= 1.15.0"
+
+license: MIT
